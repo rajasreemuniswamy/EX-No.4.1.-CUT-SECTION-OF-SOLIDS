@@ -15,7 +15,7 @@ To create the solid model from given drawing and section the solid model
 1. Open Autodesk Fusion 360 and create a new design. Select the Top Plane (XY Plane) and click on Create Sketch to begin drawing the required profile.  
 2. Select the Circle tool and draw a circle at the origin. Apply the sketch 
 dimension and set its diameter to 50 mm.
-<img width="622" height="142" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/0afc49de-2d88-4979-8c22-b92cdde2ef4d" />
+<img width="522" height="192" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/0afc49de-2d88-4979-8c22-b92cdde2ef4d" />
 
 
 3. Again, select the Circle tool and draw two concentric circles with diameters 
@@ -69,6 +69,7 @@ direction.
 circle at the specified centre position.  
 17. Finish the sketch and select the circular profile. Use the Extrude command with the Cut operation to create the required side hole in the cylindrical 
 portion. Confirm the operation to complete the side opening.  
+
 ![Uploading Screenshot 2026-11-30 212310.png…]()
 
 
@@ -86,7 +87,7 @@ necessary orthographic views on the drawing sheet.
 
 
 ##OUTPUT:
-<img width="1013" height="716" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
+<img width="413" height="216" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
 
 
 Thus, the cut section for solid model is created.
