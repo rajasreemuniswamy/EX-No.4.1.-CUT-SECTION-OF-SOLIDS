@@ -78,7 +78,7 @@ central bore are formed correctly.
 19. Select Drawing → From Design to generate the engineering drawing of the completed model. Choose the required sheet settings and place the 
 necessary orthographic views on the drawing sheet.  
 
-<img width="497" height="390" alt="Screenshot 2026-11-30 212310" src="https://github.com/user-attachments/assets/97bf659c-5ddb-41d7-a0e7-c9f08dd89a81" />
+<img width="357" height="190" alt="Screenshot 2026-11-30 212310" src="https://github.com/user-attachments/assets/97bf659c-5ddb-41d7-a0e7-c9f08dd89a81" />
 
 20. Finally, save the completed 3D model and its engineering drawing using the appropriate file name.  
 ## RESULT:
@@ -86,8 +86,10 @@ necessary orthographic views on the drawing sheet.
 <img width="490" height="306" alt="Screenshot 2026-12-06 114747" src="https://github.com/user-attachments/assets/5f418d38-a309-41be-a2e3-cffc5f6769db" />
 
 
+
+
 ##OUTPUT:
-<img width="413" height="216" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
+<img width="713" height="316" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
 
 
 Thus, the cut section for solid model is created.
