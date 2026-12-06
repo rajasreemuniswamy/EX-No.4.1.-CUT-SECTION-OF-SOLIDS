@@ -88,8 +88,9 @@ necessary orthographic views on the drawing sheet.
 
 
 
-##OUTPUT:
-<img width="713" height="316" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
+## OUTPUT:
+
+<img width="613" height="416" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
 
 
 Thus, the cut section for solid model is created.
