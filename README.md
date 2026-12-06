@@ -11,38 +11,83 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1. Open Autodesk Fusion 360 and create a new design. Select the Top Plane (XY Plane) and click on Create Sketch to begin drawing the required profile.  
+2. Select the Circle tool and draw a circle at the origin. Apply the sketch 
+dimension and set its diameter to 50 mm.
+<img width="622" height="142" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/0afc49de-2d88-4979-8c22-b92cdde2ef4d" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+3. Again, select the Circle tool and draw two concentric circles with diameters 
+30 mm and 12 mm at the left-side hole position.  
+4. Use the Sketch Dimension tool to specify the required dimensions 
+accurately.  
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="267" height="197" alt="Screenshot 2026-12-06 134940" src="https://github.com/user-attachments/assets/53f1c4f7-a88e-4f1f-9396-c0ffd83987e3" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+5. Select the required geometry and use the Dimension tool to position the circles correctly. Set the distance between the central axis and each mounting
+hole centre to 35 mm, giving a centre-to-centre distance of 70 mm between 
+the two mounting holes. 
+6. Select the Line tool and draw the required connecting lines between the 
+circular profiles.  
+7.  Use the Tangent Constraint to connect the lines smoothly with the circular 
+edges and form the outer boundary of the component.  
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="680" height="167" alt="Screenshot 2026-11-30 213011" src="https://github.com/user-attachments/assets/43b87d32-ac3a-4409-92fa-19cbbdfc0be0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+8. After completing the left-side profile, select the required lines and circular 
+geometry and use the Mirror option. Select the central vertical axis as the mirror line to obtain the corresponding profile on the right side.  
 
-7.Use extrude option to convert 3D model from sketch
+<img width="701" height="190" alt="Screenshot 2026-11-12 123211" src="https://github.com/user-attachments/assets/54f2e4ab-762e-4972-bb6f-2d52afdf8d02" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+9. Check the mirrored geometry and use the Trim tool to remove all unwanted 
+portions of the circles and lines. Ensure that the outer profile is properly 
+connected and forms a closed sketch.  
 
-8.Use revolve option to convert 2D to 3D.
+10. Click on Finish Sketch to complete the 2D profile. Select the Extrude 
+command from the Solid Create menu and select the required four closed 
+regions of the base profile.  
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+11. Enter the base thickness as 10 mm and confirm the extrusion. This creates 
+the flat base portion of the component with two mounting holes of 12 mm 
+diameter.  
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+12. Select the top circular face at the centre of the base and create a new 
+sketch. Draw a concentric circle of 50 mm diameter using the Circle and 
+Sketch Dimension tools. 
 
-## OUTPUT:
+13. Use the Extrude command to raise the central cylindrical portion to the 
+required height.  
 
+14. Select the top face of the raised cylindrical portion and create another sketch. Draw a concentric circle of 30 mm diameter to form the counterbore 
+portion.  
+15. Use the Extrude command and enter a depth of 6 mm in the required 
+direction. 
+<img width="636" height="211" alt="Screenshot 2026-11-12 124725" src="https://github.com/user-attachments/assets/70577448-c45b-4569-9596-a549b8bc8e1e" />
+
+16. Next, select the Right Plane and create a new sketch on the right-side face of the cylindrical portion. Select the Circle tool and draw the required 
+circle at the specified centre position.  
+17. Finish the sketch and select the circular profile. Use the Extrude command with the Cut operation to create the required side hole in the cylindrical 
+portion. Confirm the operation to complete the side opening.  
+![Uploading Screenshot 2026-11-30 212310.png…]()
+
+
+18. Inspect the completed 3D model from different viewing directions and verify that the base, mounting holes, central raised portion, counterbore and 
+central bore are formed correctly.  
+19. Select Drawing → From Design to generate the engineering drawing of the completed model. Choose the required sheet settings and place the 
+necessary orthographic views on the drawing sheet.  
+
+<img width="497" height="390" alt="Screenshot 2026-11-30 212310" src="https://github.com/user-attachments/assets/97bf659c-5ddb-41d7-a0e7-c9f08dd89a81" />
+
+20. Finally, save the completed 3D model and its engineering drawing using the appropriate file name.  
 ## RESULT:
+
+<img width="490" height="306" alt="Screenshot 2026-12-06 114747" src="https://github.com/user-attachments/assets/5f418d38-a309-41be-a2e3-cffc5f6769db" />
+
+
+##OUTPUT:
+<img width="1013" height="716" alt="Screenshot 2026-12-06 133355" src="https://github.com/user-attachments/assets/a6a71d95-0799-4db4-9c05-b15901936ee1" />
+
 
 Thus, the cut section for solid model is created.
 
