@@ -69,8 +69,8 @@ direction.
 circle at the specified centre position.  
 17. Finish the sketch and select the circular profile. Use the Extrude command with the Cut operation to create the required side hole in the cylindrical 
 portion. Confirm the operation to complete the side opening.  
+<img width="372" height="211" alt="Screenshot 2026-11-30 183129" src="https://github.com/user-attachments/assets/5b966ad1-642f-4d8b-a768-01a7d504f01d" />
 
-![Uploading Screenshot 2026-11-30 212310.png…]()
 
 
 18. Inspect the completed 3D model from different viewing directions and verify that the base, mounting holes, central raised portion, counterbore and 
@@ -78,7 +78,7 @@ central bore are formed correctly.
 19. Select Drawing → From Design to generate the engineering drawing of the completed model. Choose the required sheet settings and place the 
 necessary orthographic views on the drawing sheet.  
 
-<img width="357" height="190" alt="Screenshot 2026-11-30 212310" src="https://github.com/user-attachments/assets/97bf659c-5ddb-41d7-a0e7-c9f08dd89a81" />
+<img width="357" height="290" alt="Screenshot 2026-11-30 212310" src="https://github.com/user-attachments/assets/97bf659c-5ddb-41d7-a0e7-c9f08dd89a81" />
 
 20. Finally, save the completed 3D model and its engineering drawing using the appropriate file name.  
 ## RESULT:
